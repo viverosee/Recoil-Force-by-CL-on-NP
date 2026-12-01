@@ -1,0 +1,36 @@
+\documentclass[tikz]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,mexico]{babel}
+\usepackage{tikz}
+\usepackage{ragged2e}
+\usepackage{blindtext}
+\usetikzlibrary{calc,arrows}
+\usepackage{multicol}
+\usepackage{lipsum} 
+\usepackage{amsmath}
+\usepackage[sorting=none]{biblatex}
+
+\definecolor{azul}{RGB}{0, 112, 255}
+\definecolor{dielectrico}{RGB}{123, 212, 212}
+\definecolor{amarillo}{RGB}{255,194,0}
+
+\begin{document}
+\begin{tikzpicture}
+        \shade[ball color = dielectrico, opacity = 1] (0,0) circle (1.5cm);
+        \draw (0,0) circle (1.5cm);
+        \draw[red, dashed] (-1.5,0) arc (180:360:1.5 and 0.6);
+        \draw[red, dashed] (1.5,0) arc (0:180:1.5 and 0.6);
+        \draw[red, dashed, thick , latex-latex] (0,0) -- node[above]{$\textcolor{black}{a}$} (-1.5,0);
+        \draw[black, thick, -latex] (0,0) -- (0,3);
+        \draw[black, thick, -latex] (0,0) -- (3,0);
+        \draw[azul, dashed] (2,-1.5) -- (2, 3);
+        \draw[azul, dashed, thick, latex-latex] (2,2) -- node[above]{$\textcolor{black}{b}$}(0, 2);
+        \draw[azul, fill=azul] (2,0) circle (2pt);
+        \draw[azul, thick,-latex] (2,0) -- (2,1);
+        \node[] at (2.35,-0.2) {$-e$};
+        \node[] at (1.75,0.9) {$\mathbf{v}$};
+        \node[] at (2.8,0.3) {$\hat{\mathbf{e}}_x$};
+        \node[] at (-0.3,2.8) {$\hat{\mathbf{e}}_z$};
+        \node[] at (-0.55,0.95) {$\epsilon (\omega)$};
+    \end{tikzpicture}
+\end{document}
